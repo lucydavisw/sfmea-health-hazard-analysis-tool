@@ -1,0 +1,5 @@
+Function,Failure_Mode,Effect,Cause,Severity(S 1-5),Occurrence(O 1-5),Detection(D 1-5),Current_Controls,Detectability_Method,Proposed_Actions,Owner,Due_Date,Status,PostMarket_Link
+Data Sync,Data loss,Patient record missing,Network drop,5,2,3,Daily backups,Audit log check,Add sync retry+checksum,Quality Owner,2025-09-30,Open,C-101
+Auth,Session hijack,Unauthorized access,Weak token validation,4,3,3,Rate limit+alerts,Pen test+SIEM,Tighten token validation+2FA,Security Lead,2025-09-25,Planned,C-097
+UI Monitor,Stale vitals,Delayed treatment,Cache not invalidated,3,3,2,Cache TTL,Manual nurse check,Add auto invalidation,Eng Lead,2025-09-20,Open,C-103
+ETL,Wrong unit conversion,Clinical misinterpretation,Mapping error,4,2,2,Unit tests,Clinical review,Add schema validator,QE,2025-09-28,Open,C-099
